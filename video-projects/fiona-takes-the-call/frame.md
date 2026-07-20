@@ -10,11 +10,11 @@ colors:
   screen-dark: "#0D0D0D" # incoming-call / end screen black
   screen-light: "#FBF9F9" # in-call / order / confirmed screens — bone white (Stitch)
   red-brand:
-    "#9E0027" # Stitch primary — brand name at top of call screens,
+    "#C1440E" # Stitch primary — brand name at top of call screens,
     #   "Cake World" in the dark-screen wordmark, ticket label,
     #   total value, back chevron
   red-fill:
-    "#BA1434" # Stitch tint — Thomas/customer bubbles (white text),
+    "#E85D04" # Stitch tint — Thomas/customer bubbles (white text),
     #   End button, waveform bars
   black: "#141414" # logo-avatar circle at top of call screens
   ink: "#1B1C1C" # headings, body, Total label, "Order Confirmed"
